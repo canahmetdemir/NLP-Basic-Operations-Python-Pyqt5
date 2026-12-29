@@ -1,0 +1,15 @@
+.git
+.gitignore
+.DS_Store
+**/__pycache__
+*.pyc
+.venv
+venv
+.env
+.env.*
+README.md
+docker-compose.yml
+requirements-desktop.txt
+src/desktop_gui
+assets/vectors
+assets/postag_list.xlsx

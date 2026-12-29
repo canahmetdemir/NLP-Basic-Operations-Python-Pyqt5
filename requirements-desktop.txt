@@ -1,0 +1,3 @@
+# Original PyQt5 window: python -m src.desktop_gui.main_screen
+-r requirements.txt
+PyQt5>=5.15.10

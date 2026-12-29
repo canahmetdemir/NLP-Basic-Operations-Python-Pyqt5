@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17443b">
+  <meta name="description" content="Fifteen classic NLP operations on your own text, with the Python that runs them.">
+  <title>NLP Basic Operations</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317443b'/%3E%3Cpath d='M6 12h20M6 21h8M18 21h8' stroke='%23ffdf6b' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preload" href="/static/fonts/gentium-book-plus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip" href="#result" data-i18n="skip"></a>
+
+  <header class="masthead">
+    <h1 translate="no">NLP Basic Operations</h1>
+    <p data-i18n="tagline"></p>
+    <div class="masthead-tools">
+      <div class="lang" role="group" data-i18n-label="lang_label">
+        <button type="button" data-lang="tr" lang="tr" aria-label="Türkçe">TR</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+      </div>
+      <a href="https://github.com/canahmetdemir/NLP-Basic-Operations-Python-Pyqt5" translate="no">GitHub</a>
+    </div>
+  </header>
+
+  <div class="desk">
+    <nav class="index" data-i18n-label="nav_label">
+      <div id="op-list"></div>
+      <label class="op-select">
+        <span data-i18n="nav_label"></span>
+        <select id="op-select" name="operation"></select>
+      </label>
+    </nav>
+
+    <main>
+      <section class="source-text" aria-labelledby="input-title">
+        <div class="bar">
+          <h2 id="input-title"></h2>
+          <div id="samples" class="samples" role="group" data-i18n-label="samples_label"></div>
+        </div>
+        <div id="text-input">
+          <label class="visually-hidden" for="text" data-i18n="text_label"></label>
+          <textarea id="text" name="text" lang="en" rows="7" spellcheck="false" autocomplete="off"></textarea>
+          <p class="hint"><span data-i18n="text_hint"></span> <span id="count"></span></p>
+        </div>
+        <form id="pair-input" class="pair" hidden>
+          <label><span data-i18n="word1"></span><input id="word1" name="word1" lang="en" maxlength="64" autocomplete="off" spellcheck="false" autocapitalize="none"></label>
+          <label><span data-i18n="word2"></span><input id="word2" name="word2" lang="en" maxlength="64" autocomplete="off" spellcheck="false" autocapitalize="none"></label>
+        </form>
+      </section>
+
+      <section id="result" class="result" aria-labelledby="op-title" tabindex="-1">
+        <h2 id="op-title"></h2>
+        <p id="op-about" class="about"></p>
+        <div id="controls" class="controls"></div>
+        <p id="status" class="status" role="status"></p>
+        <div id="output"></div>
+      </section>
+    </main>
+
+    <aside class="code" aria-labelledby="code-title">
+      <div class="code-head">
+        <h2 id="code-title" data-i18n="code_title"></h2>
+        <button type="button" id="copy" class="plain"></button>
+        <div class="seg" role="group" data-i18n-label="code_title">
+          <button type="button" data-scope="function" data-i18n="scope_function"></button>
+          <button type="button" data-scope="file" data-i18n="scope_file"></button>
+        </div>
+        <p id="code-where" translate="no"></p>
+      </div>
+      <div id="code-scroll" class="code-scroll" tabindex="0" role="region" aria-labelledby="code-title" translate="no"></div>
+    </aside>
+  </div>
+
+  <script src="/static/i18n.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

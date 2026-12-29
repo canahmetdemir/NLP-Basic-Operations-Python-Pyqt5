@@ -1,5 +1,5 @@
 from PyQt5 import QtCore, QtGui, QtWidgets
-from operations import Operations
+from src.nlp_core.operations import Operations
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -105,7 +105,7 @@ class Ui_MainWindow(object):
             self.tableWidget.setColumnCount(2)
             self.tableWidget.setHorizontalHeaderLabels(["Word", "Tag"])
             
-            for i, (word, tag) in enumerate(result):
+            for i, (word, _, tag) in enumerate(result):
                 self.tableWidget.setItem(i, 0, QtWidgets.QTableWidgetItem(word))
                 self.tableWidget.setItem(i, 1, QtWidgets.QTableWidgetItem(tag))
             

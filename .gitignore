@@ -1,0 +1,20 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Built from GloVe by scripts/fetch_models.py (~50 MB)
+assets/vectors/
+
+# OS & IDE files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+!.env.example

@@ -1,4 +1,4 @@
-from model import Model
+from src.nlp_core.model import get_model
 
 class Operations:
 
@@ -18,7 +18,7 @@ class Operations:
 
     @staticmethod
     def getSelectedItemToModel(self,selected_item):
-        model = Model()
+        model = get_model()
 
         text = self.edit_text.toPlainText()
 
@@ -78,5 +78,3 @@ class Operations:
             self.textbox_varr1.setEnabled(True)
             self.textbox_varr2.setEnabled(True)
             self.edit_text.setEnabled(False)
-
-    

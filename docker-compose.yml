@@ -1,0 +1,12 @@
+name: nlp-basic-operations
+
+services:
+  nlp-basic-operations:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nlp-basic-operations
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8087}:8080"
+    mem_limit: 512m
